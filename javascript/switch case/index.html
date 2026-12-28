@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shopping Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Shopping Store</h1>
+        <p> Your cart</p>
+    </header>
+    <main>
+        <section class="cart-items" id="cart-items">
+            <div class="product-details" id="product">
+                <h2>Laptop</h2>
+                <p>Price: ₹50,000</p>
+                <div class="quantity">
+                    <button onclick="updateCart('decrease')">-</button>
+                    <span id="quantity">1</span>
+                    <button onclick="updateCart('increase')">+</button>
+                </div>
+                <h3 id="item-total">₹50,000</h3>
+                <button class="remove-btn" onclick="updateCart('remove')">Remove</button>
+            </div>
+            <div class="empty-cart" id="empty-cart" hidden>
+                <h2>Your cart is empty</h2>
+                <button class="add-back-btn" onclick="updateCart('restore')">Add laptop again</button>
+            </div>
+        </section>
+        <section class="order-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal">₹50,000</span>
+            </div>
+            <div class="summary-row">
+                <span>Discount</span>
+                <span id="discount">₹0</span>
+            </div>
+            <div class="coupon">
+                <input type="text" id="coupon" placeholder="SAVE10">
+                <button onclick="applyCoupon()">Apply</button>
+            </div>
+            <p id="coupon-message" role="status"></p>
+            <div class="summary-row total-row">
+                <span>Total</span>
+                <span id="final-total">₹50,000</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn" onclick="checkout()">
+                Proceed to checkout
+            </button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

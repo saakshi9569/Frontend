@@ -1,0 +1,30 @@
+<!-- Binding variable with {{}} 'Interpolation' -->
+<h1>Variable Formation:</h1>
+<p><b>Username: </b>{{username}}</p>
+<p><b>Age:</b>{{age}}</p>
+<p><b>Eligible for vote:</b>{{votingAge}}</p>
+<p><b>Addition of 10 and 20 is:</b>{{10+20}}</p>
+<p><b>Subtraction of 100 and 20 is:</b>{{100-20}}</p>
+<p><b>Multiplication of 10 and 20 is:</b>{{10*20}}</p>
+<p><b>Username in Uppercase:</b>{{username.toUpperCase()}}</p>
+<div>
+  <b>language:</b>
+  <ul>
+    <li>{{languages[0]}}</li>
+    <li>{{languages[1]}}</li>
+    <li>{{languages[2]}}</li>
+  </ul>
+</div>
+<div>
+  <b>Object Property:</b>
+  <ol>
+    <li>{{user.name}}</li>
+    <li>{{user.course}}</li>
+  </ol>
+</div>
+<div>
+  <b>Method Call:</b>{{Intro.greet()}}
+</div>
+<div>
+  <b>Ternary Operator:</b>{{age>=18 ? 'Adult' : "minor"}}
+</div>
